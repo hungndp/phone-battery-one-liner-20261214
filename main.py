@@ -5,8 +5,8 @@ from pathlib import Path
 
 LINE = (
     "3%: I'm on strike, essential services only. "
-    "You left Sarah's 11:42 'we need to talk' unread for six hours "
-    "— pocket flashlight works, your reply doesn't."
+    "Sarah's 11:42 'we need to talk' sat unread six hours: "
+    "lock-screen clock works, Sarah gets silence."
 )
 
 
